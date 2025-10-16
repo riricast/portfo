@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rihannah Castillo | Portfolio</title>
   <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="responsive.css">
 </head>
 <body>
   <header class="navbar">
@@ -219,6 +220,35 @@
   </main>
  
  
+<script>
+    const items = document.querySelectorAll('.hobby-item');
+    const leftBtn = document.querySelector('.arrow.left');
+    const rightBtn = document.querySelector('.arrow.right');
+    let current = 0;
+ 
+    function showHobby(index) {
+      items.forEach((item, i) => {
+        item.classList.remove('active', 'exit-left');
+        if (i === index) {
+          item.classList.add('active');
+        }
+      });
+    }
+   rightBtn.addEventListener('click', () => {
+      items[current].classList.add('exit-left');
+      current = (current + 1) % items.length;
+      showHobby(current);
+    });
+ 
+    leftBtn.addEventListener('click', () => {
+      items[current].classList.add('exit-left');
+      current = (current - 1 + items.length) % items.length;
+      showHobby(current);
+    });
+  </script>
+
+
+
   <script>
 function continuousVerticalCarousel(id, direction = 'down', speed = 0.4) {
   const carousel = document.getElementById(id);

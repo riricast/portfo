@@ -1,0 +1,784 @@
+/* =========================
+   💻 LAPTOP (1024x768) RESPONSIVE DESIGN
+   ========================= */
+@media screen and (max-width: 1024px) {
+  /* General layout adjustments */
+  body {
+    padding-top: 40px;
+  }
+
+  .navbar {
+    padding: 10px 30px;
+  }
+
+  .nav-links {
+    gap: 50px;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  /* Profile Section */
+  .container {
+    padding: 40px 20px;
+    gap: 20px;
+    border-radius: 50px;
+  }
+
+  .profile-photo img {
+    width: 280px;
+    border-radius: 15px;
+  }
+
+  .profile-info h1 {
+    font-size: 3rem;
+    margin-bottom: 40px;
+  }
+
+  .profile-info hr {
+  margin: 25px 0;
+  width: 100%;
+  border: 1px solid #b47c52;
+}
+
+  .student-year {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+
+  .quote {
+    font-size: 1.2rem;
+  }
+
+  /* About Me Section */
+  .content {
+    display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 220px;
+  margin-bottom: 200px;
+  }
+
+  .vertical {
+    writing-mode: vertical-rl;
+  transform: rotate(360deg);
+  font-weight: bold;
+  font-size: 40px;
+  color: #111;
+  letter-spacing: 2px;
+  flex-shrink: 0;
+  }
+
+  .AboutMe  {
+    font-size: 20px;
+  color: black;
+  text-align: justify;
+  max-width: 80%;
+  margin-bottom: 100px;
+  }
+
+  /* Hobbies Section */
+  .box {
+    max-width: 90%;
+    padding: 40px 20px;
+    height: auto;
+  }
+
+  .box1 {
+    width: 100%;
+    height: auto;
+    padding: 5px;
+  }
+
+  .Hobbies h1 {
+    font-size: 50px;
+  }
+
+  .hobby-images img {
+    width: 150px;
+    height: 220px;
+  }
+
+  .arrow {
+    font-size: 45px;
+  }
+
+  .arrow.left {
+    right: 630px;
+  }
+
+  .arrow.right {
+    left: 630px;
+  }
+
+  /* Skills Section */
+  .SkillsMastery {
+    padding: 60px 5%;
+  }
+
+  .skills-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .skills-row h2 {
+    margin: 0 auto 20px auto;
+    
+    margin-top: 50px;
+    
+  }
+
+  .coding-boxes {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .skill-box.small-box {
+    width: 150px;
+    height: 150px;
+  }
+
+  .skills-description {
+    max-width: 100%;
+    font-size: 1rem;
+  }
+
+  .creative-skills {
+    gap: 10px;
+  }
+
+  .creative-box {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .creative-text {
+    max-width: 90%;
+    text-align: justify;
+  }
+
+  .creative-box p{
+    margin-bottom: 20px;
+}
+
+.creative-text h3 {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #222;
+}
+ 
+.creative-text p {
+  color: #222;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+ 
+.creative-percentage h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #222;
+  text-align: right;
+}
+ 
+.creative-percentage span {
+  font-size: 1rem;
+  color: #222;
+  font-weight: 500;
+  margin-top: 5px;
+}  
+
+  /* Designs Section */
+  .Designs {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Designs-text {
+    max-width: 80%;
+    text-align: center;
+  }
+
+  .Designs h1 {
+    font-size: 35px;
+  }
+
+  .Designs p {
+    font-size: 22px;
+  }
+
+  .vertical-carousel-row {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .carousel-container {
+    width: 300px;
+    height: 480px;
+  }
+
+  /* Feedback Section */
+  .feedback-section h1 {
+    font-size: 40px;
+    margin-bottom: 80px;
+  }
+
+  .feedback-container {
+  display: flex;
+  
+}
+
+  .feedback-card {
+    width: 300px;
+    min-height: 330px;
+    padding: 30px;
+  }
+
+  /* Footer Section */
+  .footer-links {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .footer-item {
+    width: 250px;
+    font-size: 14px;
+  }
+
+  .facebook-icon,
+  .instagram-icon,
+  .mail-icon {
+    width: 35px;
+    height: auto;
+    left: 0;
+    top: 30%;
+  }
+
+  .footer-rights {
+    font-size: 12px;
+  }
+}
+
+
+/* =========================
+   📱 TABLET (768x893) RESPONSIVE DESIGN
+   ========================= */
+@media screen and (max-width: 768px) {
+  body {
+    padding-top: 70px;
+  }
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 20px;
+  }
+
+  .logo img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  /* Profile Section */
+  .container {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 25px;
+    border-radius: 40px;
+  }
+
+  .profile-photo img {
+    width: 230px;
+    border-radius: 15px;
+  }
+
+  .profile-info h1 {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+  }
+
+  .student-year {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+  }
+
+  .profile-info hr {
+  margin: 25px 0;
+  width: 100%;
+  border: 1px solid #b47c52;
+}
+
+  .quote {
+    font-size: 1rem;
+    margin-top: 10px;
+  }
+
+  /* About Me Section */
+
+.content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+  }
+
+  .vertical {
+    font-size: 32px;
+    writing-mode: horizontal-tb;
+    transform: none;
+    margin-bottom: 20px;
+  }
+
+  .AboutMe {
+    max-width: 90%;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0 auto;
+  }
+
+  /* Hobbies Section */
+  .box {
+    max-width: 95%;
+    padding: 30px 20px;
+    height: auto;
+    border-radius: 40px;
+  }
+
+  .box1 {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .Hobbies h1 {
+    font-size: 45px;
+  }
+
+  .hobby-images img {
+    width: 120px;
+    height: 180px;
+  }
+
+  .arrow {
+    font-size: 35px;
+  }
+
+  .arrow.left {
+    right: 500px;
+  }
+
+  .arrow.right {
+    left: 500px;
+  }
+
+  /* Skills Section */
+  .SkillsMastery {
+    padding: 40px 6%;
+  }
+
+  .SkillsMastery h1 {
+    font-size: 2rem;
+  }
+
+  .skills-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .skills-row h2 {
+    margin: 0 auto 20px auto;
+    margin-top: 50px;
+    
+  }
+
+  .coding-boxes {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .skill-box.small-box {
+    width: 140px;
+    height: 140px;
+  }
+
+  .skills-description {
+    max-width: 95%;
+    font-size: 0.95rem;
+    margin-top: 30px;
+  }
+
+  .creative-skills {
+    gap: 15px;
+  }
+
+  .creative-box {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+.creative-box p{
+    margin-bottom: 20px;
+}
+
+  .creative-text {
+    max-width: 100%;
+  }
+
+  /* Designs Section */
+  .Designs {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Designs-text {
+    max-width: 90%;
+    text-align: center;
+  }
+
+  .Designs h1 {
+    font-size: 35px;
+  }
+
+  .Designs p {
+    font-size: 20px;
+  }
+
+  .vertical-carousel-row {
+    
+    align-items: center;
+    gap: 25px;
+  }
+
+  .carousel-container {
+    width: 250px;
+    height: 400px;
+  }
+
+  /* Feedback Section */
+  .feedback-section {
+    margin-top: 120px;
+    margin-bottom: 80px;
+  }
+
+  .feedback-section h1 {
+    font-size: 35px;
+    margin-bottom: 60px;
+  }
+
+  .feedback-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .feedback-card {
+    width: 320px;
+    padding: 25px;
+  }
+
+  .feedback-text {
+    font-size: 16px;
+  }
+
+  /* Footer Section */
+  .footer-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-item {
+    width: 250px;
+    font-size: 14px;
+  }
+
+  .facebook-icon,
+  .instagram-icon,
+  .mail-icon {
+    width: 30px;
+    left: 10px;
+  }
+
+  .footer-rights {
+    font-size: 11px;
+    margin-top: 50px;
+  }
+}
+
+
+/* =========================
+   📱 MOBILE (480x825) RESPONSIVE DESIGN
+   ========================= */
+@media screen and (max-width: 480px) {
+  body {
+    padding-top: 60px;
+  }
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 15px;
+  }
+
+  .logo img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 0.7rem;
+  }
+
+  /* Profile Section */
+  .container {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    border-radius: 25px;
+  }
+
+  .profile-photo img {
+    width: 180px;
+    border-radius: 15px;
+  }
+
+  .profile-info h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .student-year {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  .quote {
+    font-size: 0.9rem;
+  }
+
+  /* About Me Section */
+  .content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+
+  .vertical {
+    font-size: 28px;
+    writing-mode: horizontal-tb;
+    transform: none;
+    margin-bottom: 10px;
+  }
+
+  .AboutMe {
+    max-width: 95%;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  /* Hobbies Section */
+  .box {
+    max-width: 95%;
+    padding: 25px 15px;
+    height: auto;
+  }
+
+  .Hobbies h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+  }
+
+  .hobby-images img {
+    width: 100px;
+    height: 150px;
+  }
+
+  .arrow {
+    font-size: 30px;
+  }
+
+  .arrow.left {
+    right: 350px;
+  }
+
+  .arrow.right {
+    left: 350px;
+  }
+
+  /* Skills Section */
+  .SkillsMastery {
+    padding: 30px 5%;
+    ;
+  }
+
+  .SkillsMastery h1 {
+    font-size: 1.8rem;
+    margin-bottom: 80px;
+  }
+
+  .skills-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+.skills-row h2 {
+    margin: 0;
+    
+  }
+
+  
+  .skill-box.small-box {
+    width: 100px;
+    height: 100px;
+   
+  }
+
+  .skills-description {
+    max-width: 95%;
+    font-size: 0.9rem;
+    
+  }
+
+  .creative-skills {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .creative-box {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+  }
+
+  .creative-text {
+    max-width: 90%;
+    
+  }
+
+.creative-box p{
+    margin-bottom: 20px;
+}
+
+  .creative-percentage h1 {
+    font-size: 1.8rem;
+  font-weight: 700;
+  color: #222;
+ 
+  margin: 0;
+
+  }
+
+  /* Designs Section */
+  .Designs {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .Designs-text {
+    max-width: 90%;
+    text-align: center;
+  }
+
+  .Designs h1 {
+    font-size: 28px;
+  }
+
+  .Designs p {
+    font-size: 18px;
+  }
+
+  .vertical-carousel-row {
+    
+    align-items: center;
+    gap: 20px;
+  }
+
+  .carousel-container {
+    width: 150px;
+    height: 300px;
+  }
+
+  /* Feedback Section */
+  .feedback-section {
+    margin-top: 80px;
+    margin-bottom: 70px;
+  }
+
+  .feedback-section h1 {
+    font-size: 30px;
+    margin-bottom: 50px;
+  }
+
+  .feedback-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .feedback-card {
+    width: 280px;
+    padding: 20px;
+  }
+
+  .feedback-text {
+    font-size: 15px;
+  }
+
+  /* Footer Section */
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer-item {
+    width: 220px;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .facebook-icon,
+  .instagram-icon,
+  .mail-icon {
+    width: 28px;
+    left: 0;
+  }
+
+  .footer-rights {
+    font-size: 10px;
+    text-align: center;
+    margin-top: 40px;
+  }
+}
